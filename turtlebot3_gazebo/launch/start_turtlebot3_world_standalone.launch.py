@@ -8,7 +8,7 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 
 
 def generate_launch_description():
-    launch_file_dir = os.path.join(get_package_share_directory('the_construct_office_gazebo'), 'launch')
+    launch_file_dir = os.path.join(get_package_share_directory('turtlebot3_gazebo'), 'launch')
 
     gazebo_start = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
